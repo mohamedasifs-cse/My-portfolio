@@ -21,9 +21,8 @@ const Footer = () => {
           {/* Brand */}
           <div>
             <a href="#" className="text-2xl font-heading font-bold flex items-center gap-2 mb-4">
-              <span className="text-white">M</span>
-              <span className="text-primary">X</span>
-              <span className="text-white">el</span>
+              <span className="text-white">Asif</span>
+              <span className="text-primary">.</span>
             </a>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Building digital solutions that make a difference. Let's create something amazing together.

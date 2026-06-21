@@ -4,9 +4,9 @@ import { Menu, X, ArrowUpRight } from "lucide-react";
 const navLinks = [
   { label: "Home", href: "#" },
   { label: "About Me", href: "#about" },
-  { label: "Services", href: "#skills" },
+  { label: "Projects", href: "#projects" },
   { label: "Portfolio", href: "#projects" },
-  { label: "Pages", href: "#achievements" },
+  { label: "Certifications", href: "#achievements" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -28,9 +28,8 @@ const Navbar = () => {
     >
       <div className="container max-w-7xl mx-auto flex items-center justify-between px-6">
         <a href="#" className="text-2xl font-heading font-bold flex items-center gap-2">
-          <span className="text-white">M</span>
-          <span className="text-primary">X</span>
-          <span className="text-white">el</span>
+          <span className="text-white">Asif</span>
+          <span className="text-primary">.</span>
         </a>
 
         {/* Desktop */}

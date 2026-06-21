@@ -12,43 +12,28 @@ const HeroSection = () => {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left Content */}
           <div className="space-y-8">
-            <div className="inline-block px-4 py-2 rounded-full border border-primary/30 bg-primary/5 text-primary text-sm font-medium opacity-0 animate-fade-up">
-              Software Developer Portfolio
-            </div>
-
             <div className="space-y-4 opacity-0 animate-fade-up" style={{ animationDelay: "0.15s" }}>
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-heading font-bold leading-tight">
-                Build{" "}
-                <span className="text-outline">
-                  Digital
-                </span>
-                <br />
-                Futures
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold leading-tight">
+                <span className="text-white">MOHAMED ASIF S</span>
               </h1>
+              <h2 className="text-2xl md:text-3xl font-semibold text-primary">
+                SOFTWARE DEVELOPER
+              </h2>
             </div>
 
             <div className="space-y-4 opacity-0 animate-fade-up" style={{ animationDelay: "0.3s" }}>
-              <h2 className="text-2xl md:text-3xl font-semibold text-white">
-                Innovate. Develop. Succeed. Fast.
-              </h2>
               <p className="text-muted-foreground text-lg max-w-xl leading-relaxed">
-                Transform your ideas into cutting-edge web solutions. I craft high-performance websites and applications tailored to your business.
+                Passionate Computer Science Engineering student focused on building innovative full-stack applications and solving real-world problems through technology.
               </p>
             </div>
 
             <div className="flex flex-wrap items-center gap-4 opacity-0 animate-fade-up" style={{ animationDelay: "0.45s" }}>
               <a
-                href="#contact"
+                href="#projects"
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-primary text-black font-semibold hover:bg-primary/90 transition-all duration-300 glow-lg hover-lift"
               >
-                Get a Free Quote
+                View My Projects
                 <ArrowRight size={20} />
-              </a>
-              <a
-                href="#projects"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-black transition-all duration-300 font-semibold"
-              >
-                Our Services
               </a>
             </div>
 
@@ -96,11 +81,16 @@ const HeroSection = () => {
               <div className="absolute inset-0 bg-gradient-primary rounded-full blur-3xl opacity-20 animate-pulse" />
               
               {/* Profile image container */}
-              <div className="relative rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl">
+              <div className="relative rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl bg-card">
                 <img
                   src="/profile.jpg"
                   alt="Mohamed Asif S - Software Developer"
                   className="w-full h-full object-cover"
+                  onError={(e) => {
+                    // If image fails to load, show initials
+                    e.currentTarget.style.display = 'none';
+                    e.currentTarget.parentElement!.innerHTML = '<div class="w-full h-full flex items-center justify-center bg-gradient-primary"><span class="text-6xl font-bold text-black">MA</span></div>';
+                  }}
                 />
               </div>
 

@@ -26,6 +26,16 @@ cp "path/to/your-profile-photo.jpg" asif-s-digital-canvas-main/public/profile.jp
 
 ### 3. New Certificates 📜
 
+#### HACKXELERATE'26 Certificate
+**Location**: `public/certificates/hackxelerate.jpg`
+**Your File**: HACKXELERATE'26 National Level Hackathon certificate
+
+**Action**:
+```bash
+# Copy certificate to:
+cp "path/to/hackxelerate-certificate.jpg" asif-s-digital-canvas-main/public/certificates/hackxelerate.jpg
+```
+
 #### HackArena 2.0 Certificate
 **Location**: `public/certificates/hackarena.jpg`
 **Your File**: HackArena 2-0 certificate.pdf (convert to JPG or save as is)
@@ -89,7 +99,7 @@ These should already exist in your `public/certificates/` folder:
 3. ✅ **Coding Profiles** - LeetCode (1418 rating) and SkillRack (1350+ problems)
 4. ✅ **Fourth Prize** - Civilathon achievement highlighted
 5. ✅ **CGPA** - 7.49 (III Sem) added to education
-6. ✅ **HackArena 2.0** - Added to hackathon participation
+6. ✅ **3 Hackathons** - HACKXELERATE'26, HackArena 2.0, and Civilathon
 7. ✅ **Updated Email** - mohamedasif.s2024cse@sece.ac.in
 
 ### Projects Updated:
@@ -148,6 +158,7 @@ git push origin main
 
 - [ ] Resume PDF added and downloads correctly
 - [ ] Profile image added and displays correctly
+- [ ] HACKXELERATE'26 certificate added
 - [ ] HackArena certificate added
 - [ ] Better Tomorrow certificate added
 - [ ] NPTEL certificate added

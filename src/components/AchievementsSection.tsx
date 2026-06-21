@@ -13,6 +13,14 @@ const hackathons = [
     type: "image" as const,
   },
   {
+    title: "HACKXELERATE'26 - National Level Hackathon",
+    event: "National Level Hackathon",
+    organizer: "KPR Institute of Engineering and Technology",
+    date: "Apr 9-10, 2026",
+    certificate: "/certificates/hackxelerate.jpg",
+    type: "image" as const,
+  },
+  {
     title: "HackArena 2.0 Zonals Round",
     event: "Ignite Room Hackathon",
     organizer: "Ignite Room",

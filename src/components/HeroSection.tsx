@@ -72,7 +72,7 @@ const HeroSection = () => {
                 <Linkedin size={20} />
               </a>
               <a
-                href="mailto:mohamedasifs.cse@gmail.com"
+                href="mailto:mohamedasif.s2024cse@sece.ac.in"
                 className="w-12 h-12 rounded-full border border-border hover:border-primary hover:text-primary transition-all duration-300 flex items-center justify-center"
                 aria-label="Email"
               >

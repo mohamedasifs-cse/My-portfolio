@@ -3,48 +3,46 @@ import { ExternalLink, Github, ArrowRight } from "lucide-react";
 
 const projects = [
   {
-    title: "HealthGuard AI",
+    title: "Patient Appointment & Medical History Management",
     description:
-      "AI-powered healthcare platform with predictive diagnostics, patient monitoring, and intelligent health recommendations using machine learning algorithms.",
-    tech: ["React", "Python", "TensorFlow", "Node.js", "MongoDB"],
-    github: "https://github.com/mohamedasifs-cse",
-    demo: "#",
+      "A full-stack MERN application with JWT-based authentication, RESTful APIs for managing patient details, medical history, prescriptions, and appointments. Features secure handling of sensitive health data with category-wise record organization and real-time updates.",
+    tech: ["React", "Node.js", "Express", "MongoDB", "JWT"],
+    github: "https://github.com/mohamedasifs-cse/Patient-Appoinment-and-Medical-History-Management",
     featured: true,
   },
   {
-    title: "Patient Appointment & Medical History Management",
+    title: "E-commerce Platform",
     description:
-      "A full-stack MERN application to manage patient appointments and maintain secure medical history records with authentication and REST APIs.",
-    tech: ["React", "Node.js", "MongoDB", "Express"],
-    github: "https://github.com/mohamedasifs-cse/Patient-Appoinment-and-Medical-History-Management",
+      "Full-stack E-commerce application with JWT-based authentication, RESTful APIs, secure product and order management, and responsive React UI with role-based access control for admins and customers.",
+    tech: ["React", "Node.js", "Express", "MongoDB", "JWT"],
+    github: "https://github.com/mohamedasifs-cse",
     featured: true,
   },
   {
     title: "Virtual Art Gallery",
     description:
-      "An immersive web-based gallery to showcase digital artworks with interactive 3D navigation and visually stunning user experience.",
-    tech: ["Three.js", "React", "CSS", "JavaScript"],
+      "Full-stack application using Python, Django, and MongoDB with secure user authentication, RESTful APIs for managing artworks, artists, and exhibitions. Features category-based browsing, search filters, and real-time updates.",
+    tech: ["Python", "Django", "MongoDB"],
     github: "https://github.com/mohamedasifs-cse/virtual-art-gallery",
-    demo: "#",
   },
   {
     title: "Smart Course & College Finder",
     description:
-      "Intelligent recommendation system helping students find the perfect course and college based on their preferences and academic profile.",
+      "Intelligent recommendation system helping students find the perfect course and college based on their preferences and academic profile using machine learning algorithms.",
     tech: ["React", "Node.js", "ML", "MongoDB"],
     github: "https://github.com/mohamedasifs-cse",
   },
   {
     title: "Trip Planner Chatbot",
     description:
-      "AI-powered conversational chatbot that helps users plan their trips with personalized recommendations and itinerary suggestions.",
+      "AI-powered conversational chatbot that helps users plan their trips with personalized recommendations and itinerary suggestions using natural language processing.",
     tech: ["Python", "NLP", "React", "API"],
     github: "https://github.com/mohamedasifs-cse",
   },
   {
     title: "Club Membership Management System",
     description:
-      "Comprehensive system to manage club memberships, events, payments, and member communications with role-based access control.",
+      "Comprehensive system to manage club memberships, events, payments, and member communications with role-based access control for different user types.",
     tech: ["Java", "Spring Boot", "MySQL", "React"],
     github: "https://github.com/mohamedasifs-cse",
   },

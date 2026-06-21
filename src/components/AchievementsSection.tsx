@@ -20,7 +20,7 @@ const hackathons = [
     date: "Apr 9-10, 2026",
     certificate: "/certificates/hackxelerate.jpg",
     type: "image" as const,
-    available: false, // ⚠️ Need to add file
+    available: true, // Real certificate
   },
   {
     title: "HackArena 2.0 Zonals Round",
@@ -28,8 +28,8 @@ const hackathons = [
     organizer: "Ignite Room",
     date: "2025",
     certificate: "/certificates/hackarena.jpg",
-    type: "image" as const,
-    available: false, // ⚠️ Need to add file
+    type: "pdf" as const,
+    available: true, // Real certificate - PDF file
   },
 ];
 
@@ -82,7 +82,7 @@ const certifications = [
     link: undefined,
     certificate: "/certificates/nptel_design_thinking.jpg",
     type: "image" as const,
-    available: false, // ⚠️ Need to add file
+    available: true, // Real certificate
   },
   {
     title: "MERN Stack Internship with Capstone Project",
@@ -92,7 +92,7 @@ const certifications = [
     link: undefined,
     certificate: "/certificates/better_tomorrow.jpg",
     type: "image" as const,
-    available: false, // ⚠️ Need to add file
+    available: true, // Real certificate
   },
   {
     title: "Oracle Java Badge",

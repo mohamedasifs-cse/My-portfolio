@@ -1,38 +1,60 @@
 import { useScrollReveal } from "@/hooks/useScrollReveal";
-import { Code2, Lightbulb, Rocket } from "lucide-react";
+import { Code2, Lightbulb, Rocket, GraduationCap } from "lucide-react";
 
 const highlights = [
-  { icon: Code2, label: "Clean Code", desc: "Writing maintainable, efficient code" },
-  { icon: Lightbulb, label: "Problem Solver", desc: "Breaking down complex challenges" },
-  { icon: Rocket, label: "Fast Learner", desc: "Adapting to new technologies quickly" },
+  { icon: Code2, label: "Clean Code", desc: "Writing maintainable, efficient, and scalable code" },
+  { icon: Lightbulb, label: "Problem Solver", desc: "Breaking down complex challenges into elegant solutions" },
+  { icon: Rocket, label: "Fast Learner", desc: "Adapting to new technologies and frameworks quickly" },
+  { icon: GraduationCap, label: "Team Player", desc: "Collaborating effectively in diverse team environments" },
 ];
 
 const AboutSection = () => {
   const ref = useScrollReveal();
 
   return (
-    <section id="about" className="section-padding">
-      <div ref={ref} className="container max-w-5xl mx-auto scroll-reveal">
-        <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-          About <span className="text-gradient">Me</span>
-        </h2>
-        <div className="w-16 h-1 bg-gradient-primary rounded-full mb-8" />
+    <section id="about" className="section-padding bg-background">
+      <div ref={ref} className="container max-w-7xl mx-auto scroll-reveal px-6">
+        <div className="max-w-3xl mb-16">
+          <h2 className="text-4xl md:text-5xl font-heading font-bold mb-6">
+            About <span className="text-primary">Me</span>
+          </h2>
+          <div className="w-20 h-1 bg-primary rounded-full mb-8" />
 
-        <p className="text-muted-foreground text-lg leading-relaxed max-w-2xl mb-12">
-          I am a motivated Computer Science Engineering student at Sri Eshwar College of Engineering (2024–2028), passionate about software development, problem solving, and building impactful applications. I enjoy working on real-world projects and continuously improving my technical skills.
-        </p>
+          <p className="text-muted-foreground text-lg leading-relaxed mb-6">
+            I am <strong className="text-white">Mohamed Asif S</strong>, a motivated Computer Science Engineering student at 
+            <strong className="text-white"> Sri Eshwar College of Engineering (2024–2028)</strong>, passionate about software development, problem solving, and building impactful applications.
+          </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <p className="text-muted-foreground text-lg leading-relaxed mb-6">
+            My journey in technology is driven by a deep curiosity to understand how things work and a commitment to creating solutions that make a difference. I enjoy working on real-world projects that challenge me to think critically and continuously improve my technical skills.
+          </p>
+
+          <p className="text-muted-foreground text-lg leading-relaxed">
+            As an aspiring <strong className="text-primary">Full Stack Developer</strong> and <strong className="text-primary">AI/ML enthusiast</strong>, 
+            I'm constantly exploring new technologies and methodologies to stay at the forefront of the ever-evolving tech landscape.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {highlights.map(({ icon: Icon, label, desc }) => (
             <div
               key={label}
-              className="glass rounded-xl p-6 hover:border-primary/30 transition-colors group"
+              className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 p-8 hover-lift"
             >
-              <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
-                <Icon size={22} className="text-primary" />
+              {/* Gradient overlay on hover */}
+              <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-5 transition-opacity duration-300" />
+              
+              <div className="relative z-10">
+                <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors duration-300 group-hover:scale-110 transform">
+                  <Icon size={28} className="text-primary" />
+                </div>
+                <h3 className="font-heading font-semibold text-xl mb-3 group-hover:text-primary transition-colors">
+                  {label}
+                </h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  {desc}
+                </p>
               </div>
-              <h3 className="font-heading font-semibold mb-1">{label}</h3>
-              <p className="text-sm text-muted-foreground">{desc}</p>
             </div>
           ))}
         </div>

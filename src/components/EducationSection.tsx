@@ -1,29 +1,63 @@
 import { useScrollReveal } from "@/hooks/useScrollReveal";
-import { GraduationCap } from "lucide-react";
+import { GraduationCap, Calendar, MapPin } from "lucide-react";
 
 const EducationSection = () => {
   const ref = useScrollReveal();
 
   return (
-    <section id="education" className="section-padding">
-      <div ref={ref} className="container max-w-5xl mx-auto scroll-reveal">
-        <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-          <span className="text-gradient">Education</span>
-        </h2>
-        <div className="w-16 h-1 bg-gradient-primary rounded-full mb-12" />
+    <section id="education" className="section-padding bg-background">
+      <div ref={ref} className="container max-w-7xl mx-auto scroll-reveal px-6">
+        <div className="max-w-3xl mb-16">
+          <h2 className="text-4xl md:text-5xl font-heading font-bold mb-6">
+            <span className="text-primary">Education</span>
+          </h2>
+          <div className="w-20 h-1 bg-primary rounded-full mb-6" />
+          <p className="text-muted-foreground text-lg">
+            My academic journey and continuous pursuit of knowledge in computer science and engineering.
+          </p>
+        </div>
 
-        <div className="relative pl-8 border-l-2 border-primary/30">
-          <div className="absolute -left-3 top-0 w-6 h-6 rounded-full bg-gradient-primary flex items-center justify-center">
-            <GraduationCap size={14} className="text-primary-foreground" />
+        <div className="relative pl-8 md:pl-12 border-l-2 border-primary/30">
+          {/* Timeline dot */}
+          <div className="absolute -left-4 top-0 w-8 h-8 rounded-full bg-primary/20 border-4 border-primary flex items-center justify-center glow">
+            <GraduationCap size={16} className="text-primary" />
           </div>
-          <div className="glass rounded-xl p-6 ml-4">
-            <span className="text-sm text-primary font-medium">2024 – 2028</span>
-            <h3 className="text-xl font-heading font-semibold mt-2">
-              B.E Computer Science and Engineering
-            </h3>
-            <p className="text-muted-foreground mt-1">
-              Sri Eshwar College of Engineering, Coimbatore
-            </p>
+
+          <div className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 p-8 ml-4 md:ml-8 hover-lift">
+            {/* Gradient overlay */}
+            <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-5 transition-opacity duration-300" />
+            
+            <div className="relative z-10">
+              <div className="flex items-center gap-3 mb-4">
+                <span className="inline-flex items-center gap-2 text-sm text-primary font-semibold bg-primary/10 px-3 py-1 rounded-full">
+                  <Calendar size={14} />
+                  2024 – 2028
+                </span>
+                <span className="text-xs text-muted-foreground">●</span>
+                <span className="text-xs text-muted-foreground">In Progress</span>
+              </div>
+
+              <h3 className="text-2xl font-heading font-bold mb-2 group-hover:text-primary transition-colors">
+                Bachelor of Engineering (B.E)
+              </h3>
+              <h4 className="text-lg font-semibold text-muted-foreground mb-4">
+                Computer Science and Engineering
+              </h4>
+
+              <div className="flex items-start gap-2 text-muted-foreground mb-6">
+                <MapPin size={18} className="text-primary mt-0.5 flex-shrink-0" />
+                <span>Sri Eshwar College of Engineering, Coimbatore, Tamil Nadu</span>
+              </div>
+
+              <div className="space-y-2">
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  <strong className="text-white">Focus Areas:</strong> Full Stack Development, Data Structures & Algorithms, AI/ML, Database Management, System Design
+                </p>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  <strong className="text-white">Key Achievements:</strong> Active participant in hackathons, completed multiple industry-relevant certifications, maintained strong academic performance
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>

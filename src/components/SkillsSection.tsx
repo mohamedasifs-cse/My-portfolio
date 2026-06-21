@@ -99,7 +99,7 @@ const SkillsSection = () => {
             Also Familiar With
           </h3>
           <div className="flex flex-wrap justify-center gap-3">
-            {["Docker", "AWS", "PostgreSQL", "Redux", "Next.js", "GraphQL", "Jest", "Webpack", "Linux", "Power BI", "TensorFlow", "Spring Boot"].map((tech) => (
+            {["AWS", "PostgreSQL", "Redux", "Next.js", "GraphQL", "Linux", "Power BI", "Spring Boot","Docker"].map((tech) => (
               <span
                 key={tech}
                 className="px-4 py-2 rounded-full bg-primary/10 text-primary border border-primary/20 text-sm font-medium hover:bg-primary/20 transition-colors"

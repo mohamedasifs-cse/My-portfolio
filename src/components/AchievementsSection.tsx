@@ -11,6 +11,7 @@ const hackathons = [
     date: "Feb 12–14, 2026",
     certificate: "/certificates/civilathon.jpeg",
     type: "image" as const,
+    available: true, // Real certificate
   },
   {
     title: "HACKXELERATE'26 - National Level Hackathon",
@@ -19,6 +20,7 @@ const hackathons = [
     date: "Apr 9-10, 2026",
     certificate: "/certificates/hackxelerate.jpg",
     type: "image" as const,
+    available: false, // ⚠️ Need to add file
   },
   {
     title: "HackArena 2.0 Zonals Round",
@@ -27,6 +29,7 @@ const hackathons = [
     date: "2025",
     certificate: "/certificates/hackarena.jpg",
     type: "image" as const,
+    available: false, // ⚠️ Need to add file
   },
 ];
 
@@ -39,6 +42,7 @@ const certifications = [
     link: "https://ude.my/UC-12c3c770-0d48-4396-933d-95f1c90f9db7",
     certificate: "/certificates/udemy_dsa.pdf",
     type: "pdf" as const,
+    available: true, // Real certificate
   },
   {
     title: "Java from Zero to First Job, Practical Guide",
@@ -48,6 +52,7 @@ const certifications = [
     link: "https://ude.my/UC-ffab73bf-78b6-4832-804a-9f69f683d3bc",
     certificate: "/certificates/udemy_java.pdf",
     type: "pdf" as const,
+    available: true, // Real certificate
   },
   {
     title: "Complete JS Bootcamp – JavaScript Programming in 7 Days",
@@ -57,6 +62,7 @@ const certifications = [
     link: "https://ude.my/UC-38bf0389-3be4-4e72-aff6-da2350bed4a8",
     certificate: "/certificates/udemy_js.pdf",
     type: "pdf" as const,
+    available: true, // Real certificate
   },
   {
     title: "Professional Certificate in SQL and SQL for Data Analysis",
@@ -66,6 +72,7 @@ const certifications = [
     link: "https://ude.my/UC-d536b793-76f2-43ef-885a-f2014301be9b",
     certificate: "/certificates/udemy_sql.jpeg",
     type: "image" as const,
+    available: true, // Real certificate
   },
   {
     title: "Design Thinking - A Primer (85% - Elite with Top 5%)",
@@ -75,6 +82,7 @@ const certifications = [
     link: undefined,
     certificate: "/certificates/nptel_design_thinking.jpg",
     type: "image" as const,
+    available: false, // ⚠️ Need to add file
   },
   {
     title: "MERN Stack Internship with Capstone Project",
@@ -84,6 +92,7 @@ const certifications = [
     link: undefined,
     certificate: "/certificates/better_tomorrow.jpg",
     type: "image" as const,
+    available: false, // ⚠️ Need to add file
   },
   {
     title: "Oracle Java Badge",
@@ -93,6 +102,7 @@ const certifications = [
     link: undefined,
     certificate: "/certificates/oracle_java.pdf",
     type: "pdf" as const,
+    available: false, // ⚠️ Need to add file
   },
   {
     title: "C Programming Training",
@@ -102,6 +112,7 @@ const certifications = [
     link: undefined,
     certificate: "/certificates/c_programming.pdf",
     type: "pdf" as const,
+    available: true, // Real certificate
   },
   {
     title: "C++ Programming Training",
@@ -111,6 +122,7 @@ const certifications = [
     link: undefined,
     certificate: "/certificates/cpp_programming.pdf",
     type: "pdf" as const,
+    available: true, // Real certificate
   },
   {
     title: "OOPs in Java",
@@ -120,6 +132,7 @@ const certifications = [
     link: undefined,
     certificate: "/certificates/oops_java.jpeg",
     type: "image" as const,
+    available: true, // Real certificate
   },
   {
     title: "Power BI Workshop",
@@ -129,6 +142,7 @@ const certifications = [
     link: undefined,
     certificate: "/certificates/powerbi.pdf",
     type: "pdf" as const,
+    available: true, // Real certificate
   },
   {
     title: "Java – 50 Easy Challenges",
@@ -138,6 +152,7 @@ const certifications = [
     link: "https://www.skillrack.com/cert/588805/JGB",
     certificate: "/certificates/java_easy.pdf",
     type: "pdf" as const,
+    available: true, // Real certificate
   },
   {
     title: "Java – 50 Very Easy Challenges",
@@ -147,6 +162,7 @@ const certifications = [
     link: "https://www.skillrack.com/cert/586959/WCP",
     certificate: "/certificates/java_very_easy.pdf",
     type: "pdf" as const,
+    available: true, // Real certificate
   },
 ];
 

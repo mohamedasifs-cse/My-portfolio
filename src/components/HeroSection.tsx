@@ -81,15 +81,17 @@ const HeroSection = () => {
               <div className="absolute inset-0 bg-gradient-primary rounded-full blur-3xl opacity-20 animate-pulse" />
               
               {/* Profile image container */}
-              <div className="relative rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl bg-card">
+              <div className="relative rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl bg-transparent">
                 <img
-                  src="/profile.jpg"
-                  alt="Mohamed Asif S - Software Developer"
+                  src="/profile.png"
+                  alt="Mohamed Asif S"
                   className="w-full h-full object-cover"
                   onError={(e) => {
-                    // If image fails to load, show initials
-                    e.currentTarget.style.display = 'none';
-                    e.currentTarget.parentElement!.innerHTML = '<div class="w-full h-full flex items-center justify-center bg-gradient-primary"><span class="text-6xl font-bold text-black">MA</span></div>';
+                    // Try .jpg if .png fails
+                    const img = e.currentTarget;
+                    if (img.src.includes('.png')) {
+                      img.src = '/profile.jpg';
+                    }
                   }}
                 />
               </div>

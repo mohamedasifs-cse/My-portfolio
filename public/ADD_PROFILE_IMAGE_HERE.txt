@@ -1,0 +1,22 @@
+📸 ADD YOUR PROFILE IMAGE HERE
+
+1. Save your professional photo (the one with gray jacket)
+2. Remove the background (use remove.bg or Photoshop)
+3. Save as: profile.jpg or profile.png
+4. Copy to this folder: asif-s-digital-canvas-main/public/
+5. Name it exactly: profile.jpg
+
+The image will automatically appear in your portfolio!
+
+Recommended specs:
+- Format: JPG or PNG (PNG preferred for transparent background)
+- Size: 800x800px or larger
+- Aspect ratio: Square (1:1)
+- Background: Transparent or removed
+
+Quick steps to remove background:
+1. Go to https://remove.bg
+2. Upload your photo
+3. Download the result
+4. Save as profile.jpg or profile.png
+5. Copy to this folder

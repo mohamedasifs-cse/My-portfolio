@@ -116,15 +116,20 @@ const AchievementsSection = () => {
   } | null>(null);
 
   return (
-    <section id="achievements" className="section-padding">
-      <div ref={ref} className="container max-w-5xl mx-auto scroll-reveal">
-        <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-          <span className="text-gradient">Certifications & Achievements</span>
-        </h2>
-        <div className="w-16 h-1 bg-gradient-primary rounded-full mb-12" />
+    <section id="achievements" className="section-padding bg-background">
+      <div ref={ref} className="container max-w-7xl mx-auto scroll-reveal px-6">
+        <div className="text-center max-w-3xl mx-auto mb-16">
+          <h2 className="text-4xl md:text-5xl font-heading font-bold mb-6">
+            <span className="text-primary">Certifications</span> & Achievements
+          </h2>
+          <div className="w-20 h-1 bg-primary rounded-full mb-6 mx-auto" />
+          <p className="text-muted-foreground text-lg">
+            Continuous learning and professional development through industry-recognized certifications and hackathon participation.
+          </p>
+        </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {certifications.map((cert) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {certifications.map((cert, index) => (
             <div
               key={cert.title}
               onClick={() =>
@@ -134,20 +139,24 @@ const AchievementsSection = () => {
                   type: cert.type,
                 })
               }
-              className="glass rounded-xl p-5 hover:border-primary/30 transition-colors group cursor-pointer"
+              className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 p-6 cursor-pointer hover-lift"
+              style={{ animationDelay: `${index * 0.05}s` }}
             >
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
-                  <Award size={20} className="text-primary" />
+              {/* Gradient overlay */}
+              <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-5 transition-opacity duration-300" />
+              
+              <div className="relative z-10 flex items-start gap-4">
+                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <Award size={22} className="text-primary" />
                 </div>
-                <div className="min-w-0">
-                  <h3 className="font-semibold text-sm leading-snug mb-1 group-hover:text-primary transition-colors">
+                <div className="min-w-0 flex-1">
+                  <h3 className="font-semibold text-sm leading-snug mb-2 group-hover:text-primary transition-colors line-clamp-2">
                     {cert.title}
                   </h3>
                   <p className="text-xs text-muted-foreground mb-2">
                     {cert.issuer}
                   </p>
-                  <div className="flex items-center gap-3 text-xs text-muted-foreground">
+                  <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground mb-2">
                     <span>{cert.date}</span>
                     {cert.hours && (
                       <>
@@ -162,7 +171,7 @@ const AchievementsSection = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={(e) => e.stopPropagation()}
-                      className="inline-flex items-center gap-1 text-xs text-primary hover:underline mt-2"
+                      className="inline-flex items-center gap-1 text-xs text-primary hover:underline"
                     >
                       Verify <ExternalLink size={12} />
                     </a>
@@ -174,43 +183,48 @@ const AchievementsSection = () => {
         </div>
 
         {/* Hackathon Participation */}
-        <h3 className="text-2xl font-heading font-bold mt-14 mb-6">
-          <span className="text-gradient">Hackathon Participation</span>
-        </h3>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {hackathons.map((hack) => (
-            <div
-              key={hack.title}
-              onClick={() =>
-                setSelectedCert({
-                  title: hack.title,
-                  certificate: hack.certificate,
-                  type: hack.type,
-                })
-              }
-              className="glass rounded-xl p-5 hover:border-primary/30 transition-colors group cursor-pointer"
-            >
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
-                  <Trophy size={20} className="text-primary" />
-                </div>
-                <div className="min-w-0">
-                  <h4 className="font-semibold text-sm leading-snug mb-1 group-hover:text-primary transition-colors">
-                    {hack.title}
-                  </h4>
-                  <p className="text-xs text-muted-foreground mb-1">
-                    {hack.event}
-                  </p>
-                  <p className="text-xs text-muted-foreground mb-2">
-                    {hack.organizer}
-                  </p>
-                  <span className="text-xs text-muted-foreground">
-                    {hack.date}
-                  </span>
+        <div className="mt-20">
+          <h3 className="text-3xl font-heading font-bold mb-8 text-center">
+            <span className="text-primary">Hackathon</span> Participation
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+            {hackathons.map((hack) => (
+              <div
+                key={hack.title}
+                onClick={() =>
+                  setSelectedCert({
+                    title: hack.title,
+                    certificate: hack.certificate,
+                    type: hack.type,
+                  })
+                }
+                className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 p-8 cursor-pointer hover-lift"
+              >
+                {/* Gradient overlay */}
+                <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-5 transition-opacity duration-300" />
+                
+                <div className="relative z-10 flex items-start gap-5">
+                  <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
+                    <Trophy size={26} className="text-primary" />
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <h4 className="font-semibold text-lg leading-snug mb-2 group-hover:text-primary transition-colors">
+                      {hack.title}
+                    </h4>
+                    <p className="text-sm text-muted-foreground mb-1">
+                      {hack.event}
+                    </p>
+                    <p className="text-xs text-muted-foreground mb-3">
+                      {hack.organizer}
+                    </p>
+                    <span className="inline-block text-xs text-primary font-medium bg-primary/10 px-3 py-1 rounded-full">
+                      {hack.date}
+                    </span>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
 

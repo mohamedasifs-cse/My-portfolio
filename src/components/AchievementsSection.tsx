@@ -28,7 +28,7 @@ const hackathons = [
     organizer: "Ignite Room",
     date: "2025",
     certificate: "/certificates/hackarena.jpg",
-    type: "pdf" as const,
+    type: "image" as const,
     available: true, // Real certificate - PDF file
   },
 ];

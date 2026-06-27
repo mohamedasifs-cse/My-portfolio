@@ -38,7 +38,7 @@ const ContactSection = () => {
               
               <div className="space-y-5">
                 <a 
-                  href="mailto:mohamedasif.s2024cse@sece.ac.in" 
+                  href="mailto:asifcscba10@gmail.com" 
                   className="flex items-center gap-4 text-muted-foreground hover:text-primary transition-colors group"
                 >
                   <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
@@ -46,7 +46,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <div className="text-xs text-muted-foreground mb-1">Email</div>
-                    <div className="text-sm font-medium">mohamedasif.s2024cse@sece.ac.in</div>
+                    <div className="text-sm font-medium">asifcscba10@gmail.com</div>
                   </div>
                 </a>
 
@@ -110,7 +110,7 @@ const ContactSection = () => {
                 <input
                   id="name"
                   type="text"
-                  placeholder="John Doe"
+                  placeholder="Name"
                   required
                   maxLength={100}
                   value={form.name}
@@ -124,7 +124,7 @@ const ContactSection = () => {
                 <input
                   id="email"
                   type="email"
-                  placeholder="john@example.com"
+                  placeholder="Email"
                   required
                   maxLength={255}
                   value={form.email}

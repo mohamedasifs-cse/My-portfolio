@@ -57,7 +57,7 @@ const HeroSection = () => {
                 <Linkedin size={20} />
               </a>
               <a
-                href="mailto:mohamedasif.s2024cse@sece.ac.in"
+                href="mailto:asifcscba10@gmail.com"
                 className="w-12 h-12 rounded-full border border-border hover:border-primary hover:text-primary transition-all duration-300 flex items-center justify-center"
                 aria-label="Email"
               >
@@ -65,7 +65,9 @@ const HeroSection = () => {
               </a>
               <a
                 href="/resume.pdf"
-                download
+                download="Mohamed_Asif_S_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="ml-4 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
               >
                 <Download size={18} />
@@ -95,10 +97,6 @@ const HeroSection = () => {
                   }}
                 />
               </div>
-
-              {/* Floating accent elements */}
-              <div className="absolute -top-4 -right-4 w-24 h-24 border-2 border-primary/30 rounded-full animate-float" />
-              <div className="absolute -bottom-8 -left-8 w-32 h-32 border-2 border-primary/20 rounded-full animate-float" style={{ animationDelay: "1s" }} />
             </div>
           </div>
         </div>

@@ -45,13 +45,7 @@ const Navbar = () => {
           ))}
         </ul>
 
-        <a
-          href="#contact"
-          className="hidden lg:flex items-center gap-2 px-6 py-3 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-black transition-all duration-300 font-medium"
-        >
-          Start Project
-          <ArrowUpRight size={18} />
-        </a>
+
 
         {/* Mobile toggle */}
         <button
@@ -79,14 +73,7 @@ const Navbar = () => {
               </li>
             ))}
           </ul>
-          <a
-            href="#contact"
-            className="flex items-center justify-center gap-2 px-6 py-3 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-black transition-all duration-300 font-medium"
-            onClick={() => setIsOpen(false)}
-          >
-            Start Project
-            <ArrowUpRight size={18} />
-          </a>
+
         </div>
       )}
     </nav>

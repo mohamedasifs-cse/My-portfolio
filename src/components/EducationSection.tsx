@@ -41,7 +41,7 @@ const EducationSection = () => {
                 Bachelor of Engineering (B.E)
               </h3>
               <h4 className="text-lg font-semibold text-muted-foreground mb-4">
-                Computer Science and Engineering | CGPA: 7.49 (III Sem)
+                Computer Science and Engineering | CGPA: 7.49 (III Year)
               </h4>
 
               <div className="flex items-start gap-2 text-muted-foreground mb-6">
@@ -57,7 +57,7 @@ const EducationSection = () => {
                   <strong className="text-white">Key Achievements:</strong> Fourth Prize in Titanium Civilathon, Active hackathon participant, Completed MERN Stack internship with Better Tomorrow, 13+ professional certifications, LeetCode Max Rating: 1418
                 </p>
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  <strong className="text-white">Coding Profiles:</strong> 110+ problems on LeetCode, 1350+ problems on SkillRack
+                  <strong className="text-white">Coding Profiles:</strong> 150+ problems on LeetCode, 1350+ problems on SkillRack
                 </p>
               </div>
             </div>

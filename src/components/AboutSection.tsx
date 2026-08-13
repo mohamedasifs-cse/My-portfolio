@@ -16,9 +16,9 @@ const AboutSection = () => {
       <div ref={ref} className="container max-w-7xl mx-auto scroll-reveal px-6">
         <div className="max-w-3xl mb-16">
           <h2 className="text-4xl md:text-5xl font-heading font-bold mb-6">
-            About <span className="text-primary">Me</span>
+            About <span className="text-muted-foreground">Me</span>
           </h2>
-          <div className="w-20 h-1 bg-primary rounded-full mb-8" />
+          <div className="w-20 h-1 bg-white rounded-full mb-8" />
 
           <p className="text-muted-foreground text-lg leading-relaxed mb-6">
             I am <strong className="text-white">Mohamed Asif S</strong>, a motivated Computer Science Engineering student at 
@@ -30,7 +30,7 @@ const AboutSection = () => {
           </p>
 
           <p className="text-muted-foreground text-lg leading-relaxed">
-            As an aspiring <strong className="text-primary">Full Stack Developer</strong> and <strong className="text-primary">AI/ML enthusiast</strong>, 
+            As an aspiring <strong className="text-white">Full Stack Developer</strong> and <strong className="text-white">AI/ML enthusiast</strong>, 
             I'm constantly exploring new technologies and methodologies to stay at the forefront of the ever-evolving tech landscape.
           </p>
         </div>
@@ -39,16 +39,16 @@ const AboutSection = () => {
           {highlights.map(({ icon: Icon, label, desc }) => (
             <div
               key={label}
-              className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 p-8 hover-lift"
+              className="group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-white/40 transition-all duration-300 p-8 hover-lift"
             >
               {/* Gradient overlay on hover */}
-              <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-5 transition-opacity duration-300" />
+              <div className="absolute inset-0 bg-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               
               <div className="relative z-10">
-                <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors duration-300 group-hover:scale-110 transform">
-                  <Icon size={28} className="text-primary" />
+                <div className="w-14 h-14 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors duration-300 group-hover:scale-110 transform">
+                  <Icon size={28} className="text-white" />
                 </div>
-                <h3 className="font-heading font-semibold text-xl mb-3 group-hover:text-primary transition-colors">
+                <h3 className="font-heading font-semibold text-xl mb-3 group-hover:text-white transition-colors">
                   {label}
                 </h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">

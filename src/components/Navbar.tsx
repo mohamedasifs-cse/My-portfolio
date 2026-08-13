@@ -28,7 +28,7 @@ const Navbar = () => {
       <div className="container max-w-7xl mx-auto flex items-center justify-between px-6">
         <a href="#" className="text-2xl font-heading font-bold flex items-center gap-2">
           <span className="text-white">Asif</span>
-          <span className="text-primary">.</span>
+          <span className="text-white">.</span>
         </a>
 
         {/* Desktop */}
@@ -65,7 +65,7 @@ const Navbar = () => {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                  className="text-sm text-muted-foreground hover:text-white transition-colors"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.label}

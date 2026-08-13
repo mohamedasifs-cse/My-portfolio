@@ -15,41 +15,41 @@
     --popover: 0 0% 5%;
     --popover-foreground: 0 0% 100%;
 
-    --primary: 159 100% 50%;
+    --primary: 0 0% 100%;
     --primary-foreground: 0 0% 0%;
 
     --secondary: 0 0% 10%;
     --secondary-foreground: 0 0% 90%;
 
     --muted: 0 0% 15%;
-    --muted-foreground: 0 0% 60%;
+    --muted-foreground: 0 0% 65%;
 
-    --accent: 159 100% 50%;
+    --accent: 0 0% 100%;
     --accent-foreground: 0 0% 0%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 159 100% 50%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 0 0% 100%;
 
     --radius: 0.5rem;
 
-    --gradient-primary: linear-gradient(135deg, hsl(159 100% 50%), hsl(170 100% 45%));
-    --gradient-accent: linear-gradient(135deg, hsl(159 100% 50%), hsl(180 100% 50%));
-    --gradient-hero: radial-gradient(circle at 50% 50%, hsl(159 100% 50% / 0.1), transparent 70%);
-    --shadow-glow: 0 0 60px hsl(159 100% 50% / 0.3);
-    --shadow-glow-lg: 0 0 100px hsl(159 100% 50% / 0.4);
+    --gradient-primary: linear-gradient(135deg, hsl(0 0% 100%), hsl(0 0% 70%));
+    --gradient-accent: linear-gradient(135deg, hsl(0 0% 100%), hsl(0 0% 50%));
+    --gradient-hero: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.08), transparent 70%);
+    --shadow-glow: 0 0 50px rgba(255, 255, 255, 0.15);
+    --shadow-glow-lg: 0 0 90px rgba(255, 255, 255, 0.25);
 
     --sidebar-background: 0 0% 3%;
     --sidebar-foreground: 0 0% 90%;
-    --sidebar-primary: 159 100% 50%;
+    --sidebar-primary: 0 0% 100%;
     --sidebar-primary-foreground: 0 0% 0%;
     --sidebar-accent: 0 0% 10%;
     --sidebar-accent-foreground: 0 0% 90%;
-    --sidebar-border: 0 0% 15%;
-    --sidebar-ring: 159 100% 50%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 0 0% 100%;
   }
 }
 

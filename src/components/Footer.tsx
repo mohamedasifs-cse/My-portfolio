@@ -22,7 +22,7 @@ const Footer = () => {
           <div>
             <a href="#" className="text-2xl font-heading font-bold flex items-center gap-2 mb-4">
               <span className="text-white">Asif</span>
-              <span className="text-primary">.</span>
+              <span className="text-white">.</span>
             </a>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Building digital solutions that make a difference. Let's create something amazing together.
@@ -42,7 +42,7 @@ const Footer = () => {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-sm text-muted-foreground hover:text-primary transition-colors"
+                    className="text-sm text-muted-foreground hover:text-white transition-colors"
                   >
                     {link.label}
                   </a>
@@ -59,7 +59,7 @@ const Footer = () => {
                 href="https://github.com/mohamedasifs-cse"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full border border-border hover:border-primary hover:text-primary transition-all duration-300 flex items-center justify-center"
+                className="w-10 h-10 rounded-full border border-border text-muted-foreground hover:border-white hover:text-white transition-all duration-300 flex items-center justify-center"
                 aria-label="GitHub"
               >
                 <Github size={18} />
@@ -68,7 +68,7 @@ const Footer = () => {
                 href="https://www.linkedin.com/in/mohamed-asif-s-cse-66aa6a333/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full border border-border hover:border-primary hover:text-primary transition-all duration-300 flex items-center justify-center"
+                className="w-10 h-10 rounded-full border border-border text-muted-foreground hover:border-white hover:text-white transition-all duration-300 flex items-center justify-center"
                 aria-label="LinkedIn"
               >
                 <Linkedin size={18} />
@@ -84,7 +84,7 @@ const Footer = () => {
         <div className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground text-center sm:text-left">
             © {new Date().getFullYear()} Mohamed Asif S. Crafted with{" "}
-            <Heart size={14} className="inline text-primary" fill="currentColor" /> using React & Tailwind CSS
+            <Heart size={14} className="inline text-white" fill="currentColor" /> using React & Tailwind CSS
           </p>
           <p className="text-xs text-muted-foreground">
             All rights reserved.
@@ -96,7 +96,7 @@ const Footer = () => {
       {showScrollTop && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-primary text-black flex items-center justify-center hover:bg-primary/90 transition-all duration-300 glow-lg z-40 animate-fade-up"
+          className="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-white text-black flex items-center justify-center hover:bg-zinc-200 transition-all duration-300 shadow-[0_0_25px_rgba(255,255,255,0.3)] z-40 animate-fade-up"
           aria-label="Scroll to top"
         >
           <ArrowUp size={20} />

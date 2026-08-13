@@ -5,8 +5,8 @@ const HeroSection = () => {
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-black">
       {/* Background glow effects */}
       <div className="absolute inset-0 bg-gradient-hero opacity-40" />
-      <div className="absolute top-1/3 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px] animate-pulse" />
-      <div className="absolute bottom-1/3 right-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px] animate-pulse" style={{ animationDelay: "2s" }} />
+      <div className="absolute top-1/3 left-1/4 w-96 h-96 bg-white/5 rounded-full blur-[120px] animate-pulse" />
+      <div className="absolute bottom-1/3 right-1/4 w-96 h-96 bg-white/5 rounded-full blur-[120px] animate-pulse" style={{ animationDelay: "2s" }} />
 
       <div className="relative z-10 container max-w-7xl mx-auto px-6 py-32">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -16,7 +16,7 @@ const HeroSection = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold leading-tight">
                 <span className="text-white">MOHAMED ASIF S</span>
               </h1>
-              <h2 className="text-2xl md:text-3xl font-semibold text-primary">
+              <h2 className="text-2xl md:text-3xl font-semibold tracking-wider text-gradient-accent uppercase">
                 SOFTWARE DEVELOPER
               </h2>
             </div>
@@ -30,7 +30,7 @@ const HeroSection = () => {
             <div className="flex flex-wrap items-center gap-4 opacity-0 animate-fade-up" style={{ animationDelay: "0.45s" }}>
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-primary text-black font-semibold hover:bg-primary/90 transition-all duration-300 glow-lg hover-lift"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-black font-semibold hover:bg-zinc-200 transition-all duration-300 shadow-[0_0_30px_rgba(255,255,255,0.2)] hover-lift"
               >
                 View My Projects
                 <ArrowRight size={20} />
@@ -42,7 +42,7 @@ const HeroSection = () => {
                 href="https://github.com/mohamedasifs-cse"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-12 h-12 rounded-full border border-border hover:border-primary hover:text-primary transition-all duration-300 flex items-center justify-center"
+                className="w-12 h-12 rounded-full border border-border hover:border-white hover:text-white transition-all duration-300 flex items-center justify-center text-muted-foreground"
                 aria-label="GitHub"
               >
                 <Github size={20} />
@@ -51,14 +51,14 @@ const HeroSection = () => {
                 href="https://www.linkedin.com/in/mohamed-asif-s-cse-66aa6a333/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-12 h-12 rounded-full border border-border hover:border-primary hover:text-primary transition-all duration-300 flex items-center justify-center"
+                className="w-12 h-12 rounded-full border border-border hover:border-white hover:text-white transition-all duration-300 flex items-center justify-center text-muted-foreground"
                 aria-label="LinkedIn"
               >
                 <Linkedin size={20} />
               </a>
               <a
                 href="mailto:asifcscba10@gmail.com"
-                className="w-12 h-12 rounded-full border border-border hover:border-primary hover:text-primary transition-all duration-300 flex items-center justify-center"
+                className="w-12 h-12 rounded-full border border-border hover:border-white hover:text-white transition-all duration-300 flex items-center justify-center text-muted-foreground"
                 aria-label="Email"
               >
                 <Mail size={20} />
@@ -68,7 +68,7 @@ const HeroSection = () => {
                 download="Mohamed_Asif_S_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="ml-4 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
+                className="ml-4 inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-white transition-colors"
               >
                 <Download size={18} />
                 Download Resume
@@ -80,10 +80,10 @@ const HeroSection = () => {
           <div className="relative opacity-0 animate-fade-up" style={{ animationDelay: "0.75s" }}>
             <div className="relative aspect-square max-w-lg mx-auto">
               {/* Glow effect behind image */}
-              <div className="absolute inset-0 bg-gradient-primary rounded-full blur-3xl opacity-20 animate-pulse" />
+              <div className="absolute inset-0 bg-white/10 rounded-full blur-3xl opacity-30 animate-pulse" />
               
               {/* Profile image container */}
-              <div className="relative rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl bg-transparent">
+              <div className="relative rounded-full overflow-hidden border-2 border-white/20 shadow-2xl bg-transparent">
                 <img
                   src="/profile.png"
                   alt="Mohamed Asif S"
@@ -104,7 +104,7 @@ const HeroSection = () => {
 
       {/* Scroll indicator */}
       <div className="absolute bottom-10 left-1/2 -translate-x-1/2 opacity-0 animate-fade-up" style={{ animationDelay: "0.9s" }}>
-        <a href="#about" className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+        <a href="#about" className="flex flex-col items-center gap-2 text-muted-foreground hover:text-white transition-colors">
           <span className="text-xs uppercase tracking-wider">Scroll Down</span>
           <div className="w-6 h-10 rounded-full border-2 border-current flex items-start justify-center p-1">
             <div className="w-1 h-2 bg-current rounded-full animate-bounce" />

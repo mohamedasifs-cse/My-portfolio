@@ -11,6 +11,14 @@ const projects = [
     featured: true,
   },
   {
+    title: "EV Super Agent OS",
+    description:
+      "An advanced multi-agent operating system designed for Electric Vehicle (EV) ecosystems, featuring intelligent agent orchestration, real-time vehicle monitoring, automated decision-making, and decentralized simulation.",
+    tech: ["Python", "AI Agents", "React", "Node.js", "FastAPI"],
+    github: "https://github.com/mohamedasifs-cse/Agent-verse",
+    featured: true,
+  },
+  {
     title: "E-commerce Platform",
     description:
       "Full-stack E-commerce application with JWT-based authentication, RESTful APIs, secure product and order management, and responsive React UI with role-based access control for admins and customers.",
@@ -56,9 +64,9 @@ const ProjectsSection = () => {
       <div ref={ref} className="container max-w-7xl mx-auto scroll-reveal px-6">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-4xl md:text-5xl font-heading font-bold mb-6">
-            Featured <span className="text-primary">Projects</span>
+            Featured <span className="text-muted-foreground">Projects</span>
           </h2>
-          <div className="w-20 h-1 bg-primary rounded-full mb-6 mx-auto" />
+          <div className="w-20 h-1 bg-white rounded-full mb-6 mx-auto" />
           <p className="text-muted-foreground text-lg">
             A showcase of my recent work, demonstrating expertise across full-stack development, AI/ML, and creative problem-solving.
           </p>
@@ -68,24 +76,24 @@ const ProjectsSection = () => {
           {projects.map((project, index) => (
             <div
               key={project.title}
-              className={`group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-primary/50 transition-all duration-300 flex flex-col hover-lift ${
+              className={`group relative overflow-hidden rounded-2xl bg-card border border-border hover:border-white/40 transition-all duration-300 flex flex-col hover-lift ${
                 project.featured ? "lg:col-span-2 lg:row-span-1" : ""
               }`}
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               {/* Gradient overlay */}
-              <div className="absolute inset-0 bg-gradient-primary opacity-0 group-hover:opacity-5 transition-opacity duration-300" />
+              <div className="absolute inset-0 bg-white/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               
               {project.featured && (
                 <div className="absolute top-4 right-4 z-10">
-                  <span className="px-3 py-1 rounded-full bg-primary/20 border border-primary text-primary text-xs font-semibold">
+                  <span className="px-3 py-1 rounded-full bg-white/10 border border-white/30 text-white text-xs font-semibold">
                     Featured
                   </span>
                 </div>
               )}
 
               <div className="relative z-10 p-8 flex flex-col flex-1">
-                <h3 className="text-xl md:text-2xl font-heading font-bold mb-4 group-hover:text-primary transition-colors">
+                <h3 className="text-xl md:text-2xl font-heading font-bold mb-4 group-hover:text-white transition-colors">
                   {project.title}
                 </h3>
                 
@@ -97,7 +105,7 @@ const ProjectsSection = () => {
                   {project.tech.map((t) => (
                     <span
                       key={t}
-                      className="text-xs px-3 py-1.5 rounded-full bg-primary/10 text-primary border border-primary/20 font-medium"
+                      className="text-xs px-3 py-1.5 rounded-full bg-white/10 text-white border border-white/20 font-medium"
                     >
                       {t}
                     </span>
@@ -109,7 +117,7 @@ const ProjectsSection = () => {
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors group/link"
+                    className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-white transition-colors group/link"
                   >
                     <Github size={18} />
                     <span>View Code</span>
@@ -122,7 +130,7 @@ const ProjectsSection = () => {
                         href={project.demo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 text-sm text-primary hover:underline group/demo"
+                        className="inline-flex items-center gap-2 text-sm text-white hover:underline group/demo"
                       >
                         <span>Live Demo</span>
                         <ArrowRight size={14} className="group-hover/demo:translate-x-1 transition-transform" />
@@ -140,7 +148,7 @@ const ProjectsSection = () => {
             href="https://github.com/mohamedasifs-cse"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-black transition-all duration-300 font-semibold"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full border-2 border-white text-white hover:bg-white hover:text-black transition-all duration-300 font-semibold"
           >
             View All Projects on GitHub
             <ExternalLink size={20} />

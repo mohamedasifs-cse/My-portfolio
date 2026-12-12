@@ -85,6 +85,16 @@ const certifications = [
     available: true, // Real certificate
   },
   {
+    title: "Organizational Behaviour (73% - Elite)",
+    issuer: "NPTEL (IIT Hyderabad)",
+    date: "Jul-Oct 2026",
+    hours: "12 week course",
+    link: undefined,
+    certificate: "/certificates/nptel_organizational_behaviour.png",
+    type: "image" as const,
+    available: true,
+  },
+  {
     title: "MERN Stack Internship with Capstone Project",
     issuer: "Better Tomorrow",
     date: "Dec 1 - Dec 19, 2025",
